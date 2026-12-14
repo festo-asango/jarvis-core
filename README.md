@@ -3,7 +3,7 @@
 **A modular, testable desktop voice assistant for Windows, macOS and Linux, inspired by
 Tony Stark's J.A.R.V.I.S.**
 
-![CI](https://github.com/sharp-boy799/jarvis-core/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/festo-asango/jarvis-core/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Platforms](https://img.shields.io/badge/platform-windows%20%7C%20macos%20%7C%20linux-lightgrey)
 ![License](https://img.shields.io/badge/license-MIT-green)

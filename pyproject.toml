@@ -9,7 +9,7 @@ description = "A modular, testable desktop voice assistant with a plugin skill s
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "sharp-boy799" }]
+authors = [{ name = "Festo Asango" }]
 keywords = ["voice-assistant", "jarvis", "speech-recognition", "automation"]
 
 [project.optional-dependencies]
